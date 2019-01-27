@@ -4,6 +4,10 @@ Windows Form  C# .Net 4.7.1 İle Yazıldı .
 
 ilk olarak bir üyelik oluşuturup daha sonra o üyelik üzerinden kayıt olduğunuz site adı kullanıcı adı ve şifreleri kaydeden ve bir listeye basan bir uygulama 
 
+Normal Oluşturduğunuz üyeliklerin  şifreleri hashlenir
+***
+
+
 3 Adet Katman Kullanıldı Data,Bus,WinUI(Proje Katmanı)
 Data da EntityModeli Bulunmakta
 
@@ -21,3 +25,5 @@ create table AppUser(UserId int identity primary key, UserName nvarchar(50),Pass
 
 
 create table PasswordManager(PasswordManagerId int identity primary key ,SiteName nvarchar(100),UserId int references AppUser(UserId),UserName nvarchar(100),Password nvarchar(max),IsActive bit,IsDeleted bit )
+
+***
