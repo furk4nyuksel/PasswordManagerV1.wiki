@@ -14,7 +14,7 @@ Data da EntityModeli Bulunmakta
 Bus'da veribanıdaki işlemleri yönetiyorum insert update delete
 
 WinUI'da ise genel uygulama ayaklanıyor 
-
+***
 DataBase Kodları
 
 create database PasswordManager
