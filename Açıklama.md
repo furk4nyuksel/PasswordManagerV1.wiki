@@ -17,6 +17,7 @@ WinUI'da ise genel uygulama ayaklanıyor
 ***
 DataBase Kodları
 
+OOB Singleton Desing Pattern Kullanılmıştır
 create database PasswordManager
 
  Use PasswordManager
